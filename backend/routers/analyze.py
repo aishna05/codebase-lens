@@ -1,9 +1,9 @@
 from fastapi import APIRouter, HTTPException
-from ..schemas import AnalyzeRequest, AnalysisResult, parse_github_url
-from ..services.github import GitHubService
-from ..services.claude import ClaudeService
-from ..services.cache import analysis_cache, files_cache
-from ..config import get_settings
+from schemas import AnalyzeRequest, AnalysisResult, parse_github_url
+from services.github import GitHubService
+from services.claude import ClaudeService
+from services.cache import analysis_cache, files_cache
+from config import get_settings
 
 router = APIRouter(prefix="/analyze", tags=["analyze"])
 

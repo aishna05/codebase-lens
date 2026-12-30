@@ -1,9 +1,9 @@
 from fastapi import APIRouter, HTTPException
-from ..schemas import ChatRequest, ChatResponse, parse_github_url
-from ..services.github import GitHubService
-from ..services.claude import ClaudeService
-from ..services.cache import files_cache
-from ..config import get_settings
+from schemas import ChatRequest, ChatResponse, parse_github_url
+from services.github import GitHubService
+from services.claude import ClaudeService
+from services.cache import files_cache
+from config import get_settings
 
 router = APIRouter(prefix="/chat", tags=["chat"])
 

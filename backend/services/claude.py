@@ -1,6 +1,6 @@
 import json
 from groq import Groq
-from ..schemas import SummaryResult, WorkflowResult, Component, TechItem, ChatResponse, DocResponse, ExplainResponse
+from schemas import SummaryResult, WorkflowResult, Component, TechItem, ChatResponse, DocResponse, ExplainResponse
 
 MODEL = "llama-3.3-70b-versatile"   # 128k context window
 MAX_TOKENS = 4096

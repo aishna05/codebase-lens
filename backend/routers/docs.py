@@ -1,9 +1,9 @@
 from fastapi import APIRouter, HTTPException
-from ..schemas import DocRequest, DocResponse, parse_github_url
-from ..services.github import GitHubService
-from ..services.claude import ClaudeService
-from ..services.cache import files_cache
-from ..config import get_settings
+from schemas import DocRequest, DocResponse, parse_github_url
+from services.github import GitHubService
+from services.claude import ClaudeService
+from services.cache import files_cache
+from config import get_settings
 
 VALID_DOC_TYPES = {"onboarding", "architecture", "api", "security", "custom"}
 

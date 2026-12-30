@@ -1,8 +1,8 @@
 from pathlib import Path
 from fastapi import APIRouter, HTTPException
-from ..schemas import ExplainRequest, ExplainResponse
-from ..services.claude import ClaudeService
-from ..config import get_settings
+from schemas import ExplainRequest, ExplainResponse
+from services.claude import ClaudeService
+from config import get_settings
 
 router = APIRouter(prefix="/explain", tags=["explain"])
 
