@@ -27,7 +27,7 @@ Interactive docs: `http://localhost:8001/docs`
 | `GROQ_API_KEY` | Yes | Groq API key — free tier at [console.groq.com](https://console.groq.com) |
 | `GITHUB_TOKEN` | No | Raises GitHub rate limit from 60 to 5,000 req/hr |
 | `DEBUG` | No | Verbose logging (default: `true`) |
-| `CORS_ORIGINS` | No | JSON array of allowed frontend origins |
+| `CORS_ORIGINS` | No | JSON array of allowed frontend origins (e.g. `["https://your-frontend.example"]`; blank values are ignored; default: localhost:5173 + :3000) |
 
 ---
 

@@ -165,7 +165,7 @@ npm run dev                  # http://localhost:5173
 |---|---|---|
 | `GROQ_API_KEY` | Yes | Groq key — free at [console.groq.com](https://console.groq.com) |
 | `GITHUB_TOKEN` | No | Raises GitHub rate limit from 60 to 5,000 req/hr |
-| `CORS_ORIGINS` | No | JSON array of allowed origins (default: localhost:5173 + :3000) |
+| `CORS_ORIGINS` | No | JSON array of allowed frontend origins (e.g. `["https://your-frontend.example"]`; blank values are ignored; default: localhost:5173 + :3000) |
 
 ---
 
