@@ -61,7 +61,7 @@ Defaults to `http://localhost:8001` if not set.
 - **Click any node** → Explain panel slides in from the right:
   - File name, language, LoC, size
   - Relative path
-  - AI-generated 3-sentence plain-English explanation (Groq / Llama)
+  - AI-generated 3-sentence plain-English explanation (Groq / GPT-OSS)
   - Click backdrop or ✕ to close
 
 ---

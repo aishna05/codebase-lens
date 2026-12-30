@@ -2,7 +2,7 @@
 
 FastAPI backend with two distinct capabilities:
 
-1. **GitHub repo analysis** — fetches any public repo, runs AI-powered summary, workflow, Q&A, and doc generation through Groq (Llama 3.3 70B)
+1. **GitHub repo analysis** — fetches any public repo, runs AI-powered summary, workflow, Q&A, and doc generation through Groq (OpenAI GPT-OSS 120B)
 2. **Local directory scan** — walks a local folder, parses import statements, counts LoC, and returns a nodes + edges graph for the frontend to render
 
 ---
@@ -194,7 +194,7 @@ Walks a **local directory**, parses import/include statements without running th
 
 ### `POST /api/explain`
 
-Reads a file from disk and returns a 3-sentence plain-English explanation of what it does, powered by Groq (Llama 3.3 70B). Called when the user clicks a node in the graph.
+Reads a file from disk and returns a 3-sentence plain-English explanation of what it does, powered by Groq (OpenAI GPT-OSS 120B). Called when the user clicks a node in the graph.
 
 **Request**
 ```json
@@ -239,7 +239,7 @@ backend/
 │   └── explain.py       # POST /api/explain  ← click-to-explain
 └── services/
     ├── github.py        # GitHub API + file fetching logic
-    ├── claude.py        # All Groq/Llama prompts + response parsing
+    ├── claude.py        # All Groq prompts + response parsing
     └── cache.py         # In-memory TTL cache (1 hr)
 ```
 

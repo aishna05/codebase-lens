@@ -10,7 +10,7 @@ Codebase Lens is an AI-powered tool that helps you understand any codebase — p
 
 ### Mode 1 — GitHub Repo Analysis
 
-Paste any public GitHub URL. The backend fetches every relevant source file, feeds them to Groq (Llama 3.3 70B), and returns:
+Paste any public GitHub URL. The backend fetches every relevant source file, feeds them to Groq (OpenAI GPT-OSS 120B), and returns:
 
 - **Summary** — what the project does, its tech stack, and key features
 - **Workflow** — architecture pattern, entry points, and how a request flows through the system
@@ -45,7 +45,7 @@ Point it at any local folder. The backend walks the directory tree, parses impor
 | Layer | Technology |
 |---|---|
 | Backend | FastAPI (Python) |
-| AI / LLM | Groq — `llama-3.3-70b-versatile` (free tier) |
+| AI / LLM | Groq — `openai/gpt-oss-120b` |
 | GitHub access | GitHub REST API |
 | Frontend | React 19, Vite 8 |
 | Graph visualisation | React Flow (`@xyflow/react`), Dagre layout (`@dagrejs/dagre`) |
